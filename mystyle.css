@@ -118,3 +118,7 @@ margin-top: -45px;
     tr:nth-child(even) {
       background-color: #334155;
     }
+	p {
+		color: white
+	}
+
